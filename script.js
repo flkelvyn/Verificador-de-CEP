@@ -43,3 +43,18 @@ async function buscarCep(cep) {
     btnBuscar.disabled = false;
   }
 }
+
+formCep.addEventListener("submit", (evento) => {
+  evento.preventDefault();
+
+  const cepLimpo = inputCep.value.replace(/\D/g, "");
+
+  if (cepLimpo.length !== 8) {
+    mensagem.textContent = "Digite um CEP válido com 8 números.";
+    mensagem.className = "erro";
+    resultado.classList.add("oculto");
+    return;
+  }
+
+  buscarCep(cepLimpo);
+});
