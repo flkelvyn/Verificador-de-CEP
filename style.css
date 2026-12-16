@@ -62,3 +62,34 @@ button {
   font-size: 16px;
 }
 
+button:disabled {
+  background: #999999;
+  cursor: not-allowed;
+}
+
+#mensagem {
+  min-height: 24px;
+  margin: 12px 0 0;
+  font-weight: bold;
+}
+
+.erro {
+  color: #c62828;
+}
+
+.info {
+  color: #2474b5;
+}
+
+#resultado {
+  width: 100%;
+}
+
+#resultado h2 {
+  margin-top: 0;
+}
+
+.oculto {
+  display: none;
+}
+
